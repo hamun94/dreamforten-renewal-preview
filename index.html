@@ -485,6 +485,78 @@
     .mv-moment .em{width:54px;height:54px}
     .mv-moment .em img{width:46px;height:46px}
   }
+
+  /* ═══ EN · English Overview 전용 — en- (다른 탭에는 영향 없음) ═══ */
+  #view-en:checked ~ header .nav label[for="view-en"]{background:#4f46e5;color:#fff}
+  #view-en:checked ~ main #page-en{display:block}
+  #en-1:checked ~ .en-p1,#en-2:checked ~ .en-p2,#en-3:checked ~ .en-p3,#en-4:checked ~ .en-p4{display:block}
+  #en-1:checked ~ .en-tabs label[for="en-1"],#en-2:checked ~ .en-tabs label[for="en-2"],#en-3:checked ~ .en-tabs label[for="en-3"],#en-4:checked ~ .en-tabs label[for="en-4"]{background:#4f46e5;color:#fff;box-shadow:0 6px 16px rgba(15,23,42,.14)}
+  .en-hero{position:relative;border-radius:24px;overflow:hidden;padding:30px 32px;color:#fff;box-shadow:var(--shadow);
+    background:radial-gradient(120% 90% at 88% 8%,#3b3fa8 0%,rgba(59,63,168,0) 58%),linear-gradient(150deg,#0c1630 0%,#1a2350 55%,#2c2f7a 100%)}
+  .en-hero::after{content:"";position:absolute;left:-60px;bottom:-120px;width:300px;height:300px;border-radius:50%;
+    background:radial-gradient(circle,rgba(129,140,248,.32),rgba(129,140,248,0) 68%);pointer-events:none}
+  .en-hero > *{position:relative;z-index:2}
+  .en-hero .en-k{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.26);padding:4px 12px;border-radius:999px;font-size:11.5px;font-weight:800;letter-spacing:.3px;margin-bottom:12px}
+  .en-hero h1{font-size:clamp(23px,3.4vw,32px);line-height:1.28;letter-spacing:-.5px;margin-bottom:10px}
+  .en-hero p{font-size:14px;color:#d6dcf3;max-width:760px}
+  .en-hero-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+  .en-hero-chips span{font-size:11.5px;font-weight:800;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.18);color:#e6e9fb}
+  .en-h3{display:flex;align-items:center;gap:9px;font-size:17px;font-weight:900;letter-spacing:-.2px;color:#14204a;margin:0 0 12px;line-height:1.35}
+  .en-h3::before{content:"";width:5px;height:19px;border-radius:3px;background:#4f46e5;flex:none}
+  .en-lead{font-size:13px;color:var(--muted);margin:-6px 0 14px}
+  .en-tbl table{min-width:0;table-layout:fixed}
+  .en-tbl tbody th{width:31%;white-space:normal;font-size:12.4px}
+  .en-tbl td{font-size:12.8px;line-height:1.6}
+  .en-tbl td .ko{display:block;color:var(--muted);font-size:12.2px;margin-top:2px}
+  .en-tbl td a{color:#3730a3;font-weight:700}
+  .en-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:var(--shadow)}
+  .en-card + .en-card{margin-top:14px}
+  .en-card h4{font-size:13.8px;font-weight:800;margin:14px 0 6px;color:#1d2a4d}
+  .en-card p{font-size:13.6px;color:#3f4d63;line-height:1.72}
+  .en-card p + p{margin-top:9px}
+  .en-card ul.en-list{list-style:none;display:flex;flex-direction:column;gap:5px;margin:6px 0 0}
+  .en-card ul.en-list li{font-size:13.3px;color:#3f4d63;line-height:1.62;padding-left:14px;position:relative}
+  .en-card ul.en-list li::before{content:"·";position:absolute;left:3px;color:#8b93c9;font-weight:800}
+  .en-card ul.en-list li b{color:#1d2a4d}
+  .en-quote{background:#eef0ff;border:1px solid #d7dbfa;border-radius:13px;padding:15px 17px;margin:4px 0 2px}
+  .en-quote b{display:block;font-size:15px;font-weight:900;color:#1e2465;margin-bottom:2px}
+  .en-quote span{font-size:13.4px;color:#3a4276}
+  .en-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .en-sh{background:#fbfcff;border:1px solid var(--line);border-radius:16px;padding:17px;display:flex;flex-direction:column;gap:9px}
+  .en-sh .tag{font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;align-self:flex-start}
+  .en-sh-m{background:#e0e7ff;color:#312e81}
+  .en-sh-w{background:#fce7f3;color:#9d174d}
+  .en-sh-b{background:#ccfbf1;color:#115e59}
+  .en-sh h4{font-size:14.6px;font-weight:900;letter-spacing:-.2px;color:#14204a;line-height:1.4;margin:0}
+  .en-sh .kr{font-size:12px;color:var(--muted);margin-top:-5px}
+  .en-sh p{font-size:12.7px;color:#4b5b70;line-height:1.62}
+  .en-sh dl{display:grid;grid-template-columns:auto 1fr;gap:4px 8px;font-size:12.2px;background:#f3f5fb;border-radius:10px;padding:10px 12px}
+  .en-sh dt{font-weight:800;color:#33445c;white-space:nowrap}
+  .en-sh dd{color:#46566b;word-break:break-word}
+  .en-sh .go{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap}
+  .en-sh .go label,.en-sh .go a{flex:1;min-width:104px;padding:9px 12px;font-size:12.6px}
+  .en-note{font-size:12px;color:var(--muted);margin-top:12px;line-height:1.65}
+  .en-back{margin-top:16px;display:flex;gap:8px;flex-wrap:wrap}
+  .en-src{margin-top:14px;padding:13px 15px;border-radius:12px;background:#f8fafc;border:1px dashed var(--line);font-size:12px;color:#5c6a7d;line-height:1.75}
+  .en-src a{color:#3730a3;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+  .en-svc{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .en-svc .en-s{background:#f8fafc;border:1px solid var(--line);border-radius:13px;padding:14px 15px}
+  .en-svc .en-s h4{margin:0 0 6px;font-size:13.8px;font-weight:900;color:#14204a}
+  .en-svc .en-s ul{list-style:none;display:flex;flex-direction:column;gap:4px}
+  .en-svc .en-s li{font-size:12.9px;color:#4b5b70;line-height:1.6;padding-left:12px;position:relative}
+  .en-svc .en-s li::before{content:"·";position:absolute;left:2px;color:#93a3b8}
+  @media (max-width:900px){
+    .en-hero{padding:24px 18px}
+    .en-cards{grid-template-columns:1fr}
+    .en-card{padding:18px 16px}
+    .en-tbl tbody th{width:34%}
+    .en-svc{grid-template-columns:1fr}
+  }
+  @media (max-width:420px){
+    .en-tbl table,.en-tbl tbody,.en-tbl tr,.en-tbl th,.en-tbl td{display:block;width:100%}
+    .en-tbl tbody th{width:100%;border-bottom:none;padding-bottom:3px;background:transparent}
+    .en-tbl tbody td{padding-top:0}
+  }
 </style>
 </head>
 <body>
@@ -493,6 +565,7 @@
 <input class="sr" type="radio" name="main-view" id="view-temp" />
 <input class="sr" type="radio" name="main-view" id="view-boy" />
 <input class="sr" type="radio" name="main-view" id="view-girl" />
+<input class="sr" type="radio" name="main-view" id="view-en" />
 
 <div class="topbar">
   <div class="topbar-in">
@@ -522,6 +595,7 @@
       <label for="view-temp">일시 · 비빌언덕</label>
       <label for="view-boy">남자 · 뭐든지쉼터</label>
       <label for="view-girl">여자 · 거꾸로쉼터</label>
+      <label for="view-en">EN</label>
     </nav>
   </div>
 </header>
@@ -1563,6 +1637,517 @@
         <details class="post"><summary><span class="left"><span class="tag t-greet">문의</span><span class="title">설문조사 문의</span></span><span class="date">2024-09-05</span></summary><div class="body"><div class="meta">자유게시판 · 여자쉼터</div>설문조사 관련 문의와 답변입니다.</div></details>
         <div class="post-note">※ 2026-11-21 원 홈페이지 커뮤니티 기준, 여자쉼터 명의 최근 게시글은 2025-12-08 ‘채용일정’입니다. 리뉴얼 후에는 쉼터별 소식을 정기적으로 올릴 수 있도록 게시판을 분리 운영할 것을 제안합니다.</div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════ EN · English Overview ════════════════ -->
+<section class="page" id="page-en">
+  <div class="en-hero">
+    <span class="en-k">English Overview · Uijeongbu Youth Shelters</span>
+    <h1>Three youth shelters, one shared website</h1>
+    <p>Youth Culture Community Teens-Keeper (사단법인 청소년문화공동체 십대지기) operates three youth shelters in Uijeongbu City, Gyeonggi-do, Republic of Korea. This page is an English summary of the Korean information on this website (www.dreamforten.co.kr).</p>
+    <div class="en-hero-chips">
+      <span>Operating organization · est. 2000</span>
+      <span>Mobile outreach · FORTEN</span>
+      <span>Women's short-term shelter · 2003</span>
+      <span>Men's short-term shelter · 2007</span>
+    </div>
+  </div>
+
+  <input class="sr" type="radio" name="tab-en" id="en-1" checked />
+  <input class="sr" type="radio" name="tab-en" id="en-2" />
+  <input class="sr" type="radio" name="tab-en" id="en-3" />
+  <input class="sr" type="radio" name="tab-en" id="en-4" />
+
+  <nav class="tabs en-tabs">
+    <label for="en-1">Overview · Organization</label>
+    <label for="en-2">Mobile Shelter · FORTEN</label>
+    <label for="en-3">Women's Shelter</label>
+    <label for="en-4">Men's Shelter</label>
+  </nav>
+
+  <!-- ── EN 1. Overview / Operating Organization ── -->
+  <div class="panel en-p1">
+    <div class="en-card">
+      <h3 class="en-h3">Operating Organization</h3>
+      <div class="tablewrap en-tbl">
+        <table>
+          <tbody>
+            <tr><th>Organization name</th><td>Youth Culture Community Teens-Keeper (사단법인 청소년문화공동체 십대지기)</td></tr>
+            <tr><th>Supervisory ministry</th><td>Ministry of Gender Equality and Family (MOGEF), Republic of Korea</td></tr>
+            <tr><th>Established</th><td>April 1, 2000 (Incorporated April 26, 2004)</td></tr>
+            <tr><th>Address</th><td>2F, Christian Youth Vision Center, 12 Biu-ro, Uijeongbu-si, Gyeonggi-do 11617, Republic of Korea<span class="ko">경기도 의정부시 비우로 12, 2층 기독청소년비전센터</span></td></tr>
+            <tr><th>Phone</th><td>+82-31-826-0586</td></tr>
+            <tr><th>Fax</th><td>+82-31-855-0586</td></tr>
+            <tr><th>Email</th><td>ddoraetell@daum.net</td></tr>
+            <tr><th>Website</th><td><a href="https://www.ddorae.org/en" target="_blank" rel="noopener">www.ddorae.org/en ↗</a><span class="ko">Official English page of the operating organization</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h4>Organization Name &amp; Identity</h4>
+      <p>Youth Culture Community Teens-Keeper (사단법인 청소년문화공동체 십대지기) is an incorporated nonprofit association dedicated to advocating for and protecting teenagers. The name “Teens-Keeper” represents an organization that stands by and empowers youth. Depending on the context, it is also referred to as “Tenjigi” (combining Ten for teenagers and jigi for keeper), “Sipdaejigi” (the Korean pronunciation of 십대지기), or simply “Keepers of Teenagers.”</p>
+      <h4>About the Association</h4>
+      <p>Founded on April 1, 2000 (and incorporated on April 26, 2004), Youth Culture Community Teens-Keeper is a youth nonprofit corporation under the Ministry of Gender Equality and Family (MOGEF) of the Republic of Korea. Based in Uijeongbu City, Gyeonggi-do, we operate under the guiding spirit of “making good soil for young people,” providing protection, counseling, care, and self-reliance support for out-of-home and at-risk youth and children.</p>
+    </div>
+
+    <div class="en-card">
+      <h3 class="en-h3">Our Three Youth Shelters</h3>
+      <div class="en-cards">
+        <article class="en-sh">
+          <span class="tag en-sh-m">Mobile outreach · non-residential</span>
+          <h4>Uijungbu-si street youth shelter(Mobility) "FORTEN"</h4>
+          <div class="kr">의정부시일시청소년쉼터(이동형) · 포텐</div>
+          <p>A mobile youth shelter that goes out to meet young people on the street in the evening and at night. Staff take the FORTEN bus and set up an outdoor space with tents where youth gather.</p>
+          <dl>
+            <dt>Opened</dt><dd>December 24, 2012</dd>
+            <dt>Phone</dt><dd>+82-31-871-1318<br />+82-10-2015-1318</dd>
+          </dl>
+          <div class="go">
+            <label class="btn btn-out" for="en-2">Read more →</label>
+            <label class="btn btn-blue" for="view-temp">Korean page</label>
+          </div>
+        </article>
+        <article class="en-sh">
+          <span class="tag en-sh-w">Residential · 24 hours</span>
+          <h4>Uijeongbu Women's Short-term Youth Shelter</h4>
+          <div class="kr">의정부시여자단기청소년쉼터</div>
+          <p>Protection and accommodation for girls and young women aged 9 to 24, in a community where everyone's dignity is protected.</p>
+          <dl>
+            <dt>Opened</dt><dd>May 27, 2003</dd>
+            <dt>Phone</dt><dd>+82-31-837-1318</dd>
+            <dt>Capacity</dt><dd>15 residents</dd>
+          </dl>
+          <div class="go">
+            <label class="btn btn-out" for="en-3">Read more →</label>
+            <label class="btn btn-pink" for="view-girl">Korean page</label>
+          </div>
+        </article>
+        <article class="en-sh">
+          <span class="tag en-sh-b">Residential · 24 hours</span>
+          <h4>Uijeongbu Men's Short-term Youth Shelter</h4>
+          <div class="kr">의정부시남자단기청소년쉼터</div>
+          <p>Protection, accommodation and meals for boys and young men aged 9 to 24, helping them grow into capable and healthy members of society.</p>
+          <dl>
+            <dt>Opened</dt><dd>May 21, 2007</dd>
+            <dt>Phone</dt><dd>+82-31-829-1318</dd>
+            <dt>Capacity</dt><dd>15 residents</dd>
+          </dl>
+          <div class="go">
+            <label class="btn btn-out" for="en-4">Read more →</label>
+            <label class="btn btn-teal" for="view-boy">Korean page</label>
+          </div>
+        </article>
+      </div>
+      <p class="en-note">Each of the three shelters is an independent social welfare facility with its own unique registration number (Charity ID) and its own Executive Director (기관장). The three shelters share this website (www.dreamforten.co.kr) as their official website.</p>
+    </div>
+  </div>
+
+  <!-- ── EN 2. Mobile Shelter ("FORTEN") ── -->
+  <div class="panel en-p2">
+    <div class="en-card">
+      <h3 class="en-h3">Uijungbu-si street youth shelter(Mobility) "FORTEN"</h3>
+      <p class="en-lead">의정부시일시청소년쉼터(이동형) · 포텐</p>
+      <h4>Organization Information</h4>
+      <div class="tablewrap en-tbl">
+        <table>
+          <tbody>
+            <tr><th>Organization name</th><td>Uijungbu-si street youth shelter(Mobility) "FORTEN"<span class="ko">의정부시일시청소년쉼터(이동형)</span></td></tr>
+            <tr><th>Charity ID (Unique Registration No.)</th><td>127-82-86987</td></tr>
+            <tr><th>Address</th><td>5F, 359 Sinheung-ro, Uijeongbu-si, Gyeonggi-do, 11683, Republic of Korea<span class="ko">경기도 의정부시 신흥로 359, 5층</span></td></tr>
+            <tr><th>Phone</th><td>+82-31-871-1318 / +82-10-2015-1318</td></tr>
+            <tr><th>Email</th><td>hamun94@gmail.com | forten1318@daum.net</td></tr>
+            <tr><th>Opened</th><td>December 24, 2012 (Established November 1, 2012)</td></tr>
+            <tr><th>Facility type</th><td>Mobile (outreach) drop-in youth shelter — a non-residential youth welfare facility</td></tr>
+            <tr><th>Operating organization</th><td>Youth Culture Community Teens-Keeper (사단법인 청소년문화공동체 십대지기), an incorporated nonprofit association dedicated to advocating for and protecting teenagers. The name "Teens-Keeper" represents an organization that stands by and empowers youth. Depending on the context, it is also referred to as "Tenjigi" (combining Ten for teenagers and jigi for keeper), "Sipdaejigi" (the Korean pronunciation of 십대지기), or simply "Keepers of Teenagers."</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="en-card">
+      <h3 class="en-h3">Relationship to the Operating Organization and This Website</h3>
+      <p>Uijungbu-si street youth shelter(Mobility) "FORTEN" is operated by Youth Culture Community Teens-Keeper (사단법인 청소년문화공동체 십대지기), an incorporated nonprofit association. The association operates three youth shelters in Uijeongbu City, and this website (www.dreamforten.co.kr) is the shared official website of all three shelters:</p>
+      <ul class="en-list">
+        <li>Uijungbu-si street youth shelter(Mobility) "FORTEN" (의정부시일시청소년쉼터(이동형)) — this shelter, a mobile outreach shelter</li>
+        <li>Uijeongbu Men's Short-term Youth Shelter (의정부시남자단기청소년쉼터)</li>
+        <li>Uijeongbu Women's Short-term Youth Shelter (의정부시여자단기청소년쉼터)</li>
+      </ul>
+      <p>Each of the three shelters is an independent social welfare facility with its own unique registration number (Charity ID) and its own Executive Director (기관장). The three shelters share this website as their official website. Our shelter does not have a separate website. This website is our official website.</p>
+    </div>
+
+    <div class="en-card">
+      <h3 class="en-h3">About Our Shelter</h3>
+      <p>Uijungbu-si street youth shelter(Mobility) "FORTEN" is the mobile youth shelter in Uijeongbu City. It is a "moving youth shelter" that goes out to meet young people on the street in the evening and at night. We reach out to youth who are thinking about running away from home or who are already away from home, and provide the services they need — counseling, emergency assistance, information, and more — on the spot, where they are.</p>
+      <p>FORTEN was established on November 1, 2012 and opened on December 24, 2012. Unlike a short-term youth shelter, which provides residential protection and accommodation, FORTEN is a non-residential, outreach-based drop-in shelter: our staff take the FORTEN bus and set up an outdoor space with tents in the places where youth gather, and offer care, counseling, and connection to services there.</p>
+      <p>We are a youth welfare facility established under Article 16 (Prevention of Running Away from Home and Protection Support) and Article 31 (Types of Youth Welfare Facilities) of the Youth Welfare Support Act, and Article 17 (Types of Youth Facilities) of the Framework Act on Youth of the Republic of Korea.</p>
+      <h4>History</h4>
+      <ul class="en-list">
+        <li><b>November 1, 2012</b> — Established.</li>
+        <li><b>December 24, 2012</b> — Opened.</li>
+        <li><b>May 1, 2023</b> — The third Executive Director took office.</li>
+        <li><b>2024</b> — Signed a memorandum of understanding with the Uijeongbu City Addiction Management Integrated Support Center, together with the city's youth shelters (men's, women's, and mobile).</li>
+      </ul>
+    </div>
+
+    <div class="en-card">
+      <h3 class="en-h3">Mission</h3>
+      <div class="en-quote">
+        <b>A hill to lean on for young people on the street.</b>
+        <span>We help at-risk youth on the street stay safe and grow healthy.</span>
+      </div>
+      <h4>Our Values</h4>
+      <p>Our vision is to be "a hill to lean on for youth" (청소년을 위한 비빌언덕):</p>
+      <ul class="en-list">
+        <li><b>Recovery:</b> A hill to lean on that helps youth in danger recover.</li>
+        <li><b>Professional practice:</b> A hill to lean on built on the professionalism and practice of youth workers.</li>
+        <li><b>Community solidarity:</b> A hill to lean on that brings change through solidarity and cooperation in the community.</li>
+      </ul>
+      <p>"Cheongsonyeon-eul wihan bibil eondeok" (청소년을 위한 비빌언덕) means a hill that youth can lean on. We aim to be that hill for young people: a safe zone that supports their potential and growth, gives them a chance to get back on their feet after a setback, and connects them with the local resources they need to stand on their own.</p>
+      <h4>Operating Philosophy</h4>
+      <p>Based on the philosophy of Youth Culture Community Teens-Keeper, our guiding spirit is "making good soil for young people." We tend the hearts of young people, improve their difficult circumstances, and support their growth. We commit our skills and expertise to caring for out-of-home youth in crisis so that they can find hope in life.</p>
+      <h4>Core Values</h4>
+      <ul class="en-list">
+        <li>We are happy workers.</li>
+        <li>We care for young people with a kind heart.</li>
+        <li>We are a place where young people worn out by life can recharge their hope.</li>
+      </ul>
+      <p>Our support helps youth on the street recover and move forward, so that they can return to their families and communities as healthy members.</p>
+    </div>
+
+    <div class="en-card">
+      <h3 class="en-h3">Who We Serve</h3>
+      <div class="tablewrap en-tbl">
+        <table>
+          <tbody>
+            <tr><th>Eligibility</th><td>Youth aged 9 to 24, of all genders — youth in crisis and youth who have run away from home or are thinking of doing so</td></tr>
+            <tr><th>Service area</th><td>Uijeongbu City and the northern Gyeonggi region (Yangju, Dongducheon, Pocheon, and Yeoncheon)</td></tr>
+            <tr><th>Street outreach hours</th><td>Wednesday–Friday, 19:00–24:00</td></tr>
+            <tr><th>Office and regional tour hours</th><td>Monday–Tuesday, 09:00–18:00</td></tr>
+            <tr><th>Staff hours</th><td>Monday–Tuesday, 09:00–18:00<br />Wednesday–Friday, 15:00–24:00</td></tr>
+            <tr><th>Cost</th><td>Free of charge</td></tr>
+            <tr><th>Contact</th><td>+82-10-2015-1318</td></tr>
+            <tr><th>Accommodation</th><td>Not provided — FORTEN is a non-residential outreach shelter and has no overnight beds</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h4>Where We Meet Youth</h4>
+      <ul class="en-list">
+        <li><b>Monday–Tuesday, 09:00–18:00</b> — Office (5F, 359 Sinheung-ro, Uijeongbu) and regional tour of Uijeongbu, Yangju, Dongducheon, Pocheon, and Yeoncheon</li>
+        <li><b>Wednesday, 19:30–23:00</b> — In front of Uijeongbu Homeplus (Geumo-dong), Uijeongbu</li>
+        <li><b>Thursday, 19:30–23:00</b> — Across from Lotte Cinema, Millak 2-jigu (Millak 2-dong), Uijeongbu</li>
+        <li><b>Friday, 19:30–23:00</b> — Across from the Hanwha Life Insurance building, Uijeongbu Station</li>
+      </ul>
+    </div>
+
+    <div class="en-card">
+      <h3 class="en-h3">Programs and Services</h3>
+      <p style="margin-bottom:12px">By finding youth in crisis and building relationships with them, we provide services that match their needs and requests.</p>
+      <div class="en-svc">
+        <div class="en-s">
+          <h4>1. Care (Emergency Services)</h4>
+          <ul><li>Food</li><li>A space to rest</li><li>Emergency supplies</li><li>Mobile phone charging</li></ul>
+        </div>
+        <div class="en-s">
+          <h4>2. Recovery (Counseling)</h4>
+          <ul><li>Individual counseling and art therapy counseling</li><li>Career counseling</li></ul>
+        </div>
+        <div class="en-s">
+          <h4>3. Healing (Medical Services)</h4>
+          <ul><li>Emergency treatment and referral to medical institutions</li></ul>
+        </div>
+        <div class="en-s">
+          <h4>4. Learning (Education)</h4>
+          <ul><li>Runaway prevention education</li><li>Sex education</li><li>Smoking and alcohol education</li></ul>
+        </div>
+        <div class="en-s">
+          <h4>5. Culture (Cultural Services)</h4>
+          <ul><li>Karaoke, DVD viewing, Nintendo Wii, board games, internet search, and books</li></ul>
+        </div>
+        <div class="en-s">
+          <h4>6. Community (Social Integration Services)</h4>
+          <ul><li>Support for returning home</li><li>Links with the local community and institutions</li><li>Training volunteer workers</li><li>Community education</li><li>Outreach and public information activities</li></ul>
+        </div>
+      </div>
+      <h4>The FORTEN Bus and Outdoor Space</h4>
+      <ul class="en-list">
+        <li>The FORTEN mobile bus — a bus converted into a moving shelter</li>
+        <li>Front interior: space for services and counseling</li>
+        <li>Rear interior: space for information search, books, first aid, group counseling, and other programs</li>
+        <li>A counseling table, a book corner, and a computer for information search</li>
+        <li>Body composition measurement (InBody)</li>
+        <li>Board games</li>
+        <li>An outdoor counseling and public information space set up with tents at the street outreach sites</li>
+      </ul>
+      <div class="en-src">
+        This page provides an English summary of the Korean content on this website. 이 페이지는 홈페이지 한국어 내용을 영문으로 요약한 것입니다.<br />
+        Korean pages: <a href="http://www.dreamforten.co.kr/move_01.html" target="_blank" rel="noopener">이동쉼터 안내</a> · <a href="http://www.dreamforten.co.kr/main.html" target="_blank" rel="noopener">www.dreamforten.co.kr</a><br />
+        English summary as of December 2026.
+      </div>
+    </div>
+
+    <div class="en-back">
+      <label class="btn btn-out" for="en-1">← Back to Overview</label>
+      <label class="btn btn-out" for="view-temp">일시 · 비빌언덕 (Korean)</label>
+    </div>
+  </div>
+
+  <!-- ── EN 3. Women's Shelter ── -->
+  <div class="panel en-p3">
+    <div class="en-card">
+      <h3 class="en-h3">Uijeongbu Women's Short-term Youth Shelter</h3>
+      <p class="en-lead">의정부시여자단기청소년쉼터</p>
+      <h4>Organization Information</h4>
+      <div class="tablewrap en-tbl">
+        <table>
+          <tbody>
+            <tr><th>Organization name</th><td>Uijeongbu Women's Short-term Youth Shelter (의정부시여자단기청소년쉼터)</td></tr>
+            <tr><th>Charity ID (Unique Registration No.)</th><td>127-82-62495</td></tr>
+            <tr><th>Address</th><td>12 Biu-ro, Uijeongbu-si, Gyeonggi-do, Republic of Korea (1F; 4F, Ganeung-dong)<span class="ko">경기도 의정부시 비우로 12 1층(가능동 4층)</span></td></tr>
+            <tr><th>Phone</th><td>+82-31-837-1318</td></tr>
+            <tr><th>Fax</th><td>+82-31-874-1009</td></tr>
+            <tr><th>Email</th><td>guide1318@hanmail.net</td></tr>
+            <tr><th>Opened</th><td>May 27, 2003</td></tr>
+            <tr><th>Operating organization</th><td>Youth Culture Community Tenjigi (사단법인 청소년문화공동체 십대지기), an incorporated nonprofit association. "Tenjigi" comes from the Korean name "Sipdaejigi," which means "keepers of teenagers."</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="en-card">
+      <h3 class="en-h3">Relationship to the Operating Organization and This Website</h3>
+      <p>Uijeongbu Women's Short-term Youth Shelter is operated by Youth Culture Community Tenjigi (사단법인 청소년문화공동체 십대지기). The association operates three youth shelters in Uijeongbu City, and this website (www.dreamforten.co.kr) is the shared official website of all three shelters:</p>
+      <ul class="en-list">
+        <li>Uijeongbu Mobile Drop-in Youth Shelter "FORTEN" (의정부시일시청소년쉼터(이동형, 포텐))</li>
+        <li>Uijeongbu Men's Short-term Youth Shelter (의정부시남자단기청소년쉼터)</li>
+        <li>Uijeongbu Women's Short-term Youth Shelter (의정부시여자단기청소년쉼터)</li>
+      </ul>
+      <p>Our shelter does not have a separate website. This website is our official website.</p>
+    </div>
+
+    <div class="en-card">
+      <h3 class="en-h3">About Our Shelter</h3>
+      <p>Uijeongbu Women's Short-term Youth Shelter was established by Uijeongbu City as the first public youth shelter in northern Gyeonggi Province and has been in operation since it opened on May 27, 2003. We provide protection and accommodation to youth in crisis, helping to prevent them from being exposed to harmful environments and from falling into a cycle of delinquency.</p>
+      <p>We are a youth welfare facility established under Article 16 (Prevention of Running Away from Home and Protection Support) and Article 31 (Types of Youth Welfare Facilities) of the Youth Welfare Support Act, and Article 17 (Types of Youth Facilities) of the Framework Act on Youth of the Republic of Korea.</p>
+    </div>
+
+    <div class="en-card">
+      <h3 class="en-h3">Mission</h3>
+      <div class="en-quote">
+        <b>A community where everyone's dignity is protected.</b>
+        <span>We support the safe protection, recovery, and independence of out-of-home youth.</span>
+      </div>
+      <h4>Our Values</h4>
+      <ul class="en-list">
+        <li><b>Respect:</b> We accept each young person as they are, as an independent individual.</li>
+        <li><b>Care:</b> We recognize each other's vulnerabilities, look after one another, and share our thoughts and feelings.</li>
+        <li><b>Participation:</b> We express ourselves freely and communicate as equals.</li>
+        <li><b>Development:</b> We help young people discover their potential and grow in a balanced way.</li>
+      </ul>
+      <h4>Operating Philosophy</h4>
+      <p>Based on the philosophy of Youth Culture Community Tenjigi, our guiding spirit is "making good soil for young people." We tend the hearts of young people, improve their difficult circumstances, and support their growth. We commit our skills and expertise to caring for out-of-home youth in crisis so that they can find hope in life.</p>
+      <h4>Core Values</h4>
+      <ul class="en-list">
+        <li>We are happy workers.</li>
+        <li>We care for young people with a kind heart.</li>
+        <li>We are a place where young people worn out by life can recharge their hope.</li>
+      </ul>
+      <p>Our support helps youth in crisis grow, recover, and become independent, so that they can return to their families and society as healthy members of the community.</p>
+    </div>
+
+    <div class="en-card">
+      <h3 class="en-h3">Who We Serve</h3>
+      <div class="tablewrap en-tbl">
+        <table>
+          <tbody>
+            <tr><th>Eligibility</th><td>Girls and young women aged 9 to 24</td></tr>
+            <tr><th>Hours</th><td>Open 24 hours a day</td></tr>
+            <tr><th>Length of stay</th><td>Up to 3 months, which can be extended up to two times</td></tr>
+            <tr><th>Capacity</th><td>15 residents</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="en-card">
+      <h3 class="en-h3">Programs and Services</h3>
+      <div class="en-svc">
+        <div class="en-s">
+          <h4>1. Protection</h4>
+          <ul>
+            <li>Food, clothing, and shelter for healthy growth</li>
+            <li>Medical services for health recovery</li>
+            <li>A stable, supportive environment that serves as an emergency shelter and substitute home for rest and recovery</li>
+            <li>Legal protection services to prevent delinquency, and education and cultural activities that encourage positive thinking</li>
+          </ul>
+        </div>
+        <div class="en-s">
+          <h4>2. Counseling</h4>
+          <ul>
+            <li>Counseling to identify the causes of and solutions to a wide range of problems</li>
+            <li>Case management</li>
+            <li>Specialized group counseling for self-understanding and personal growth</li>
+          </ul>
+        </div>
+        <div class="en-s">
+          <h4>3. Family and Social Reintegration</h4>
+          <ul>
+            <li>Family counseling to improve family relationships, and support for returning home</li>
+            <li>Linking youth with community resources for alternative living arrangements</li>
+            <li>Basic education needed for social adjustment</li>
+            <li>Learning support, career counseling, and job support to help youth return to society as healthy adults</li>
+          </ul>
+        </div>
+        <div class="en-s">
+          <h4>4. Community Network and Prevention</h4>
+          <ul>
+            <li>Outreach and public awareness activities to prevent youth from running away from home</li>
+            <li>Building a local safety net for youth in crisis through community networks and partnerships</li>
+            <li>Expert supervision to strengthen staff professionalism and service quality</li>
+            <li>Publications and mid- to long-term planning to systematize shelter operations</li>
+          </ul>
+        </div>
+        <div class="en-s">
+          <h4>5. Special Programs</h4>
+          <ul>
+            <li>Strengthening our identity as an integrated youth facility</li>
+            <li>Public events to raise awareness of the youth protection system and to build cooperation with government and support agencies</li>
+          </ul>
+        </div>
+      </div>
+      <div class="en-src">
+        This page provides an English summary of the Korean content on this website. 이 페이지는 홈페이지 한국어 내용을 영문으로 요약한 것입니다.
+      </div>
+    </div>
+
+    <div class="en-back">
+      <label class="btn btn-out" for="en-1">← Back to Overview</label>
+      <label class="btn btn-out" for="view-girl">여자 · 거꾸로쉼터 (Korean)</label>
+    </div>
+  </div>
+
+  <!-- ── EN 4. Men's Shelter ── -->
+  <div class="panel en-p4">
+    <div class="en-card">
+      <h3 class="en-h3">Uijeongbu Men's Short-term Youth Shelter</h3>
+      <p class="en-lead">의정부시남자단기청소년쉼터 · “뭐든지쉼터”</p>
+      <h4>Organization Information</h4>
+      <div class="tablewrap en-tbl">
+        <table>
+          <tbody>
+            <tr><th>Organization name</th><td>Uijeongbu Men's Short-term Youth Shelter (의정부시남자단기청소년쉼터)</td></tr>
+            <tr><th>Charity ID (Unique Registration No.)</th><td>[To be confirmed]</td></tr>
+            <tr><th>Address</th><td>5F, 56 Gyeongui-ro, Uijeongbu-si, Gyeonggi-do, Republic of Korea (Yupung Building)<span class="ko">경기도 의정부시 경의로 56, 5층 (유풍빌딩)</span></td></tr>
+            <tr><th>Phone</th><td>+82-31-829-1318</td></tr>
+            <tr><th>Fax</th><td>+82-31-872-1318</td></tr>
+            <tr><th>Email</th><td>uys1318@naver.com</td></tr>
+            <tr><th>Opened</th><td>May 21, 2007 (Established May 2007)</td></tr>
+            <tr><th>Facility type</th><td>Residential short-term youth shelter — open 24 hours a day, 365 days a year</td></tr>
+            <tr><th>Operating organization</th><td>Youth Culture Community Teens-Keeper (사단법인 청소년문화공동체 십대지기), an incorporated nonprofit association dedicated to advocating for and protecting teenagers. The name "Teens-Keeper" represents an organization that stands by and empowers youth. Depending on the context, it is also referred to as "Tenjigi" (combining Ten for teenagers and jigi for keeper), "Sipdaejigi" (the Korean pronunciation of 십대지기), or simply "Keepers of Teenagers."</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="en-card">
+      <h3 class="en-h3">Relationship to the Operating Organization and This Website</h3>
+      <p>Uijeongbu Men's Short-term Youth Shelter is operated by Youth Culture Community Teens-Keeper (사단법인 청소년문화공동체 십대지기), an incorporated nonprofit association. The association operates three youth shelters in Uijeongbu City, and this website (www.dreamforten.co.kr) is the shared official website of all three shelters:</p>
+      <ul class="en-list">
+        <li>Uijungbu-si street youth shelter(Mobility) "FORTEN" (의정부시일시청소년쉼터(이동형)) — a mobile outreach shelter</li>
+        <li>Uijeongbu Men's Short-term Youth Shelter (의정부시남자단기청소년쉼터)</li>
+        <li>Uijeongbu Women's Short-term Youth Shelter (의정부시여자단기청소년쉼터)</li>
+      </ul>
+      <p>Each of the three shelters is an independent social welfare facility with its own unique registration number (Charity ID) and its own Executive Director (기관장). The three shelters share this website as their official website. Our shelter does not have a separate website. This website is our official website.</p>
+    </div>
+
+    <div class="en-card">
+      <h3 class="en-h3">About Our Shelter</h3>
+      <p>Uijeongbu Men's Short-term Youth Shelter is a residential youth shelter in Uijeongbu City, operated by Youth Culture Community Teens-Keeper under an entrustment agreement with Uijeongbu City. It opened on May 21, 2007. We provide temporary protection and free accommodation and meals to youth who have run away from home, helping to keep them from harmful environments and from being drawn into delinquency.</p>
+      <p>Young people call this shelter “뭐든지쉼터” (Mwoedeunji Shelter, “Anything Shelter”) — a name for youth who take on challenges. Here, young people can rest safely for a while, try new things, and take the time they need to recover and grow.</p>
+      <p>We are a youth welfare facility established under Article 16 (Prevention of Running Away from Home and Protection Support) and Article 31 (Types of Youth Welfare Facilities) of the Youth Welfare Support Act, and Article 17 (Types of Youth Facilities) of the Framework Act on Youth of the Republic of Korea.</p>
+      <h4>History</h4>
+      <ul class="en-list">
+        <li><b>May 2007</b> — Established.</li>
+        <li><b>May 21, 2007</b> — Opened under entrustment from Uijeongbu City.</li>
+      </ul>
+    </div>
+
+    <div class="en-card">
+      <h3 class="en-h3">Mission</h3>
+      <div class="en-quote">
+        <b>Helping youth grow into capable, healthy members of society who take charge of their own lives.</b>
+        <span>We offer out-of-home youth safety, comfortable rest, and opportunities, so that they achieve recovery and growth and become healthy members of society.</span>
+      </div>
+      <h4>Operating Philosophy</h4>
+      <p>Based on the philosophy of Youth Culture Community Teens-Keeper, our guiding spirit is "making good soil for young people." We tend the hearts of young people, improve their difficult circumstances, and support their growth. We commit our skills and expertise to caring for out-of-home youth in crisis so that they can find hope in life.</p>
+      <h4>Core Values</h4>
+      <ul class="en-list">
+        <li>We are happy workers.</li>
+        <li>We care for young people with a kind heart.</li>
+        <li>We are a place where young people worn out by life can recharge their hope.</li>
+      </ul>
+      <p>Our support helps youth in crisis grow, recover, and become independent, so that they can return to their families and society as healthy members of the community.</p>
+    </div>
+
+    <div class="en-card">
+      <h3 class="en-h3">Who We Serve</h3>
+      <div class="tablewrap en-tbl">
+        <table>
+          <tbody>
+            <tr><th>Eligibility</th><td>Boys and young men aged 9 to 24 — out-of-home and at-risk youth in need of protection</td></tr>
+            <tr><th>Hours</th><td>Open 24 hours a day, 365 days a year</td></tr>
+            <tr><th>Length of stay</th><td>Up to 3 months, extendable up to 9 months in total (a second extension is possible)</td></tr>
+            <tr><th>Capacity</th><td>15 residents</td></tr>
+            <tr><th>Cost</th><td>Free of charge — accommodation and meals are provided</td></tr>
+            <tr><th>Contact</th><td>+82-31-829-1318</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="en-card">
+      <h3 class="en-h3">Programs and Services</h3>
+      <p style="margin-bottom:12px">We provide protection, counseling, education, and activities that match each young person's situation and needs, and walk alongside them through case management.</p>
+      <div class="en-svc">
+        <div class="en-s">
+          <h4>1. Protection and Daily Living</h4>
+          <ul><li>Safe accommodation, meals, and clothing 24 hours a day, 365 days a year</li><li>Daily living guidance and training</li><li>Medical support and legal support services</li></ul>
+        </div>
+        <div class="en-s">
+          <h4>2. Counseling</h4>
+          <ul><li>Individual, group, peer, and parent counseling</li><li>Online, letter, and telephone counseling</li><li>Case management</li></ul>
+        </div>
+        <div class="en-s">
+          <h4>3. Learning and School Support</h4>
+          <ul><li>School life and volunteer activities</li><li>Preparation for the Certificate of High School Equivalency (검정고시) through an alternative school</li><li>Individual learning support for youth who have paused their schooling</li></ul>
+        </div>
+        <div class="en-s">
+          <h4>4. Emotional and Psychological Support</h4>
+          <ul><li>Music class and art therapy</li><li>Smoking prevention, alcohol prevention, and sex education</li><li>Community programs</li></ul>
+        </div>
+        <div class="en-s">
+          <h4>5. Cultural, Sports, and Challenge Activities</h4>
+          <ul><li>Movies and videos, musicals and theatre performances</li><li>Hiking, cycling, football, basketball, bowling, and badminton; trips to amusement parks and camps</li><li>Visits to youth cultural facilities (billiards, karaoke, PC room)</li><li>“뭐든지 프로젝트” (Mwoedeunji Project): challenges the youth choose themselves, such as climbing Jirisan and indoor archery</li><li>Year-end parties and birthday parties</li></ul>
+        </div>
+        <div class="en-s">
+          <h4>6. Case Management and Special Projects</h4>
+          <ul><li>뭐든지데이 (counseling) · 뭐든지다행 (activities) · 뭐든지배움 (education) · 뭐든지말행 (rights-based) · 자립해냄 (self-reliance)</li><li>Medical, legal, and case support</li></ul>
+        </div>
+        <div class="en-s">
+          <h4>7. Research and Publication</h4>
+          <ul><li>Shelter newsletter</li><li>Annual operation report</li></ul>
+        </div>
+      </div>
+      <div class="en-src">
+        This page provides an English summary of the Korean content on this website. 이 페이지는 홈페이지 한국어 내용을 영문으로 요약한 것입니다.
+        Korean pages: <a href="http://www.dreamforten.co.kr/boy_01.html" target="_blank" rel="noopener">남자쉼터 이용안내</a> · <a href="http://www.dreamforten.co.kr/main.html" target="_blank" rel="noopener">www.dreamforten.co.kr</a><br />
+        English summary as of December 2026. Items marked [To be confirmed] will be updated once verified.
+      </div>
+    </div>
+
+    <div class="en-back">
+      <label class="btn btn-out" for="en-1">← Back to Overview</label>
+      <label class="btn btn-out" for="view-boy">남자 · 뭐든지쉼터 (Korean)</label>
     </div>
   </div>
 </section>
